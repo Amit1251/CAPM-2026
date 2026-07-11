@@ -39,6 +39,14 @@ module.exports = cds.service.impl(async function () {
 
     });
 
+    // Delete operation for Books entity
+    this.on('DELETE', 'Books', async (req) => {
+        const deletedBook = await db.run([
+            DELETE.from(Books).where({ ID: req.data.ID })
+        ]);
+        return deletedBook;
+    });
+
 
 
 

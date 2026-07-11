@@ -10,3 +10,8 @@ Content-Type: application/json
 "publishedDate": "2008-08-01",
 "digitalCopy": true
 }
+
+
+###
+
+DELETE http://localhost:4004/odata/v4/library-srv/Books(550e8400-e29b-41d4-a716-446655440001) HTTP/1.1
