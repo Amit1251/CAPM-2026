@@ -1,0 +1,6 @@
+ID,title,author,price,publishedDate,digitalCopy
+550e8400-e29b-41d4-a716-446655440001,Clean Code,Robert C. Martin,499.99,2008-08-01,true
+550e8400-e29b-41d4-a716-446655440002,The Pragmatic Programmer,Andrew Hunt,599.50,1999-10-30,true
+550e8400-e29b-41d4-a716-446655440003,JavaScript: The Good Parts,Douglas Crockford,350.00,2008-05-15,false
+550e8400-e29b-41d4-a716-446655440004,Design Patterns,Erich Gamma,799.99,1994-10-31,false
+550e8400-e29b-41d4-a716-446655440005,You Don't Know JS,Kyle Simpson,450.75,2015-12-27,true
